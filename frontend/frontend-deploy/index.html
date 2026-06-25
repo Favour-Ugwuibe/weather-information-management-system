@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Information Management System (WIMS)</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>🌤 Weather Information Management System</h1>
+
+        <p>
+            Localized Weather Decision Support for
+            Umuahia North,
+            Umuahia South
+            and Ikwuano
+        </p>
+
+    </header>
+
+    <div class="search-box">
+
+        <select id="lgaSelect">
+
+            <option value="Umuahia North">
+                Umuahia North
+            </option>
+
+            <option value="Umuahia South">
+                Umuahia South
+            </option>
+
+            <option value="Ikwuano">
+                Ikwuano
+            </option>
+
+        </select>
+
+        <button id="searchBtn" onclick="getWeather()">
+            Check Weather
+        </button>
+
+    </div>
+
+    <div id="weather-dashboard"></div>
+
+</div>
+
+<footer>
+
+    <p>
+
+        Weather Information Management System (WIMS)
+
+        <br>
+
+        Developed by Isaac Patrick Chukwu
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

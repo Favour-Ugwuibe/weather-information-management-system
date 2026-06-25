@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umuahia Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1 class="title">
+            Umuahia Weather Dashboard
+        </h1>
+
+        <div class="search-box">
+
+            <select id="lgaSelect">
+                <option value="Umuahia North">Umuahia North</option>
+                <option value="Umuahia South">Umuahia South</option>
+                <option value="Ikwuano">Ikwuano</option>
+            </select>
+
+            <button id="searchBtn" onclick="getWeather()">
+                Search
+            </button>
+
+        </div>
+
+        <div id="weather-dashboard"></div>
+
+    </div>
+
+   <footer>
+    © 2026 Developed by Isaac Patrick Chukwu
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

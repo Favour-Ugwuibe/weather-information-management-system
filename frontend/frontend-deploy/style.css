@@ -1,0 +1,169 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+min-height:100vh;
+background:#071633;
+color:white;
+padding:40px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+font-size:3rem;
+}
+
+.search-box{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:12px;
+margin-bottom:35px;
+}
+
+.search-box select{
+padding:12px;
+border:none;
+border-radius:10px;
+font-size:16px;
+min-width:220px;
+}
+
+.search-box button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+font-weight:bold;
+}
+
+.search-box button:hover{
+background:#4b7bec;
+color:white;
+}
+
+.search-box button:active{
+transform:scale(0.95);
+}
+
+.search-box button:disabled{
+opacity:0.7;
+cursor:not-allowed;
+}
+
+#weather-dashboard{
+display:flex;
+justify-content:center;
+}
+
+.weather-card{
+width:100%;
+max-width:650px;
+background:#1c2945;
+border-radius:20px;
+padding:30px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+.weather-card:hover{
+transform:translateY(-5px);
+}
+
+.last-updated{
+margin-bottom:20px;
+color:#d0d0d0;
+font-size:14px;
+}
+
+.weather-card h2{
+margin-bottom:15px;
+font-size:2rem;
+}
+
+.weather-card img{
+width:90px;
+margin:10px auto;
+display:block;
+}
+
+.weather-card h1{
+font-size:3rem;
+margin:15px 0;
+}
+
+.description{
+margin-bottom:25px;
+font-size:1.2rem;
+color:#e6e6e6;
+}
+
+.details{
+text-align:left;
+margin-top:20px;
+}
+
+.details p{
+margin:12px 0;
+font-size:1rem;
+}
+
+footer{
+text-align:center;
+margin-top:30px;
+color:#ccc;
+font-size:14px;
+}
+
+@media(max-width:768px){
+
+body{
+    padding:20px;
+}
+
+.title{
+    font-size:2rem;
+}
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    margin-bottom:35px;
+}
+
+.search-box select{
+    width:300px;
+}
+
+.search-box button{
+    width:150px;
+}
+
+.search-box select,
+.search-box button{
+    width:100%;
+}
+
+.weather-card{
+    padding:20px;
+}
+
+.weather-card h1{
+    font-size:2.5rem;
+}
+
+}
